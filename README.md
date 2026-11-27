@@ -26,10 +26,10 @@ focus: [performance, server tools, quality of life]
 
 | Project | What it does | Downloads |
 |---|---|---|
-| [ViewDistanceTweaks](https://modrinth.com/plugin/viewdistancetweaks) | Adjusts view distance live based on server load | ![](https://img.shields.io/modrinth/dt/viewdistancetweaks?style=flat-square&color=1bd96a&label=) |
-| [LuckTAB](https://modrinth.com/plugin/lucktab) | Tablist and nametags with LuckPerms and custom icons | ![](https://img.shields.io/modrinth/dt/lucktab?style=flat-square&color=1bd96a&label=) |
-| [NeoLux](https://modrinth.com/shader/neolux) | Iris shader pack | ![](https://img.shields.io/modrinth/dt/neolux?style=flat-square&color=1bd96a&label=) |
-| [VJobs](https://modrinth.com/plugin/vjobs) | Jobs plugin with structure pings and hunter jobs | ![](https://img.shields.io/modrinth/dt/vjobs?style=flat-square&color=1bd96a&label=) |
+| [ViewDistanceTweaks](https://modrinth.com/plugin/viewdistancetweaks) | Adjusts view distance live based on server load | ![downloads](https://paperstream.dev/badges/viewdistancetweaks.svg) |
+| [LuckTAB](https://modrinth.com/plugin/lucktab) | Tablist and nametags with LuckPerms and custom icons | ![downloads](https://paperstream.dev/badges/lucktab.svg) |
+| [NeoLux](https://modrinth.com/shader/neolux) | Iris shader pack | ![downloads](https://paperstream.dev/badges/neolux.svg) |
+| [VJobs](https://modrinth.com/plugin/vjobs) | Jobs plugin with structure pings and hunter jobs | ![downloads](https://paperstream.dev/badges/vjobs.svg) |
 
 ## Tools I use
 
