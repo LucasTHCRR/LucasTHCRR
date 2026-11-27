@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1bd96a&height=140&section=header&text=LucasTHCR&fontColor=ffffff&fontSize=52&fontAlignY=38" width="100%" alt="LucasTHCR" />
+<img src="https://paperstream.dev/badges/profile-header.svg" width="100%" alt="LucasTHCR" />
 
-[![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=1BD96A&center=true&vCenter=true&width=520&lines=Minecraft+plugin+developer;Paper+%C2%B7+Folia+%C2%B7+Velocity;Owner+of+PaperStream;Shipping+one+tick+at+a+time)](https://paperstream.dev)
+[![Typing](https://paperstream.dev/badges/profile-typing.svg)](https://paperstream.dev)
 
-[![Modrinth](https://img.shields.io/badge/Modrinth-PaperStream-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/organization/paperstream)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dc.gg/paperstream)
-[![Website](https://img.shields.io/badge/paperstream.dev-0d1117?style=for-the-badge&logo=firefox&logoColor=white)](https://paperstream.dev)
+[![Modrinth](https://paperstream.dev/badges/profile-modrinth.svg)](https://modrinth.com/organization/paperstream)
+[![Discord](https://paperstream.dev/badges/profile-discord.svg)](https://dc.gg/paperstream)
+[![Website](https://paperstream.dev/badges/profile-website.svg)](https://paperstream.dev)
 
 </div>
 
@@ -49,4 +49,4 @@ focus: [performance, server tools, quality of life]
 - ✉️ support@paperstream.dev
 - 🌐 https://paperstream.dev
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1bd96a,100:0d1117&height=90&section=footer" width="100%" alt="" />
+<img src="https://paperstream.dev/badges/profile-footer.svg" width="100%" alt="" />
