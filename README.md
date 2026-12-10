@@ -50,7 +50,7 @@ Own Paper fork, own Velocity fork, an anti-VPN service written in Rust and libra
     <td align="center"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" /><br /><sub>Java<br />plugins, forks</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" alt="Rust" /><br /><sub>Rust<br />Intel service</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="48" alt="Gradle" /><br /><sub>Gradle<br />builds</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="48" alt="Maven" /><br /><sub>Maven<br />Central releases</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="48" alt="Maven" /><br /><sub>Maven<br />builds, Central releases</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /><br /><sub>Python<br />tools, bots</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /><br /><sub>Node.js<br />website, tests</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" /><br /><sub>Linux<br />servers</sub></td>
