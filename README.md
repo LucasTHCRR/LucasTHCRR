@@ -15,7 +15,7 @@
 name: LucasTHCR
 main: dev.paperstream.Developer
 version: 2026-RELEASE
-api-version: "26.2"
+api-version: "26.4"
 author: LucasTHCR
 folia-supported: true
 stack: [Java, Rust, Gradle, Maven, Python]
