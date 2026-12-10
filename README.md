@@ -18,11 +18,22 @@ version: 2026-RELEASE
 api-version: "26.2"
 author: LucasTHCR
 folia-supported: true
-stack: [Java, Gradle, Python]
-focus: [performance, server tools, quality of life]
+stack: [Java, Rust, Gradle, Python]
+focus: [performance, server software, quality of life]
 ```
 
-## Top projects
+Own Paper fork, own Velocity fork, an anti-VPN service written in Rust and libraries on Maven Central. All plugins and libraries are open source, benchmarks are public.
+
+## Server software and services
+
+| Project | What it is |
+|---|---|
+| [PaperStream Server](https://github.com/LucasTHCRR/PaperStream) | Paper fork for 26.1 to 26.4: faster chunk loading, less CPU, protection against lag machines |
+| [PaperProxy](https://codeberg.org/LucasTHCR/PaperProxy) | Velocity fork that runs Velocity and BungeeCord plugins side by side |
+| [PaperStream Intel](https://paperstream.dev/intel) | Free anti-VPN lookup service, written in Rust, no key needed |
+| [updater-api](https://codeberg.org/LucasTHCR/updater-api) | Update checks and downloads for plugins, on Maven Central |
+
+## Top plugins
 
 | Project | What it does | Downloads |
 |---|---|---|
@@ -30,18 +41,23 @@ focus: [performance, server tools, quality of life]
 | [LuckTAB](https://modrinth.com/plugin/lucktab) | Tablist and nametags with LuckPerms and custom icons | ![downloads](https://paperstream.dev/badges/lucktab.svg) |
 | [NeoLux](https://modrinth.com/shader/neolux) | Iris shader pack | ![downloads](https://paperstream.dev/badges/neolux.svg) |
 | [VJobs](https://modrinth.com/plugin/vjobs) | Jobs plugin with structure pings and hunter jobs | ![downloads](https://paperstream.dev/badges/vjobs.svg) |
+| [ProxyShield](https://modrinth.com/plugin/proxyshield) | Anti-VPN and anti-proxy protection for Paper, Folia, Velocity and more | |
 
 ## Tools I use
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,gradle,python,linux,docker,git,idea,nodejs&theme=dark" alt="Tools" />
-</p>
-
-## Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LucasTHCRR&theme=github-dark-blue&hide_border=true" alt="Streak" />
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" /><br /><sub>Java<br />plugins, forks</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" alt="Rust" /><br /><sub>Rust<br />Intel service</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="48" alt="Gradle" /><br /><sub>Gradle<br />builds</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /><br /><sub>Python<br />tools, bots</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /><br /><sub>Node.js<br />website, tests</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" /><br /><sub>Linux<br />servers</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" /><br /><sub>Docker<br />deployment</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /><br /><sub>Git<br />version control</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=idea&theme=dark" width="48" alt="IntelliJ IDEA" /><br /><sub>IntelliJ IDEA<br />editor</sub></td>
+  </tr>
+</table>
 
 ## Contact
 
